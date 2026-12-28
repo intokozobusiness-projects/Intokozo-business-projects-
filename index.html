@@ -4,379 +4,259 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="INTOKOZO BUSINESS PROJECT - Building construction, renovations, painting and plumbing in Orange Farm, Gauteng.">
-<meta name="theme-color" content="#101010">
 
-<title>INTOKOZO BUSINESS PROJECT | Building Excellence</title>
+<title>INTOKOZO BUSINESS PROJECT | Construction Services</title>
+
+<meta name="description" content="INTOKOZO BUSINESS PROJECT offers building construction, renovations, painting and plumbing services in Orange Farm, Gauteng, South Africa.">
 
 <style>
-:root {
-  --black: #101010;
-  --dark: #181818;
-  --gold: #d4af37;
-  --white: #ffffff;
-  --grey: #b8b8b8;
-}
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: var(--black);
-  color: var(--white);
-  line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    line-height: 1.7;
 }
 
-a { text-decoration: none; }
+:root {
+    --gold: #c9a343;
+    --black: #101010;
+    --white: #ffffff;
+}
 
 header {
-  background: rgba(12,12,12,.97);
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid #39301b;
+    background: var(--black);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 3px solid var(--gold);
 }
 
 .logo {
-  color: var(--gold);
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: 1px;
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--gold);
+    letter-spacing: 1px;
 }
 
 nav {
-  display: flex;
-  gap: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
 }
 
 nav a {
-  color: white;
-  font-size: 13px;
-  font-weight: bold;
-  text-transform: uppercase;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
 }
 
-nav a:hover { color: var(--gold); }
+nav a:hover {
+    color: var(--gold);
+}
 
 .hero {
-  min-height: 680px;
-  display: flex;
-  align-items: center;
-  padding: 100px 8%;
-  background:
-    linear-gradient(90deg, rgba(0,0,0,.94), rgba(0,0,0,.55)),
-    url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85")
-    center/cover no-repeat;
+    min-height: 530px;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.95),
+        rgba(0,0,0,0.65)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 9%;
+    color: white;
 }
 
-.hero-content { max-width: 750px; }
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  margin-bottom: 20px;
+.hero small {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
 }
 
 .hero h1 {
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.08;
-  text-transform: uppercase;
-  margin-bottom: 25px;
+    font-size: clamp(36px, 7vw, 65px);
+    line-height: 1.15;
+    max-width: 750px;
 }
-
-.hero h1 span { color: var(--gold); }
 
 .hero p {
-  color: #e2e2e2;
-  font-size: 17px;
-  max-width: 590px;
-  margin-bottom: 35px;
+    max-width: 600px;
+    margin: 25px 0;
+    color: #eeeeee;
+    font-size: 17px;
 }
 
-.btn {
-  display: inline-block;
-  padding: 14px 27px;
-  background: var(--gold);
-  color: #111;
-  font-weight: bold;
-  border-radius: 3px;
-  margin: 5px;
-  transition: .3s;
+.button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    width: fit-content;
+    transition: 0.3s;
 }
 
-.btn:hover {
-  background: white;
-  transform: translateY(-3px);
+.button:hover {
+    background: white;
 }
 
-.btn-outline {
-  background: transparent;
-  border: 1px solid var(--gold);
-  color: white;
+section {
+    padding: 75px 9%;
 }
-
-section { padding: 90px 8%; }
 
 .section-title {
-  text-align: center;
-  margin-bottom: 50px;
-}
-
-.section-title h2 {
-  font-size: clamp(29px, 4vw, 42px);
-  text-transform: uppercase;
-}
-
-.section-title h2 span { color: var(--gold); }
-
-.section-title p {
-  color: var(--grey);
-  margin-top: 10px;
+    font-size: 32px;
+    color: var(--black);
+    margin-bottom: 15px;
 }
 
 .gold-line {
-  width: 75px;
-  height: 4px;
-  background: var(--gold);
-  margin: 15px auto;
+    width: 65px;
+    height: 4px;
+    background: var(--gold);
+    margin-bottom: 25px;
 }
 
-/* SERVICES */
+.about {
+    background: white;
+}
 
-.services { background: #171717; }
+.about p {
+    max-width: 800px;
+    color: #555;
+}
+
+.services {
+    background: #f5f5f5;
+}
+
+.services-intro {
+    color: #555;
+    margin-bottom: 30px;
+}
 
 .service-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
 }
 
 .service-card {
-  background: #222;
-  border: 1px solid #393939;
-  overflow: hidden;
-  transition: .3s;
+    background: white;
+    padding: 28px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
 }
 
-.service-card:hover {
-  transform: translateY(-8px);
-  border-color: var(--gold);
+.service-card h3 {
+    color: var(--black);
+    margin-bottom: 10px;
+    font-size: 20px;
 }
 
-.service-card img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-  display: block;
+.service-card p {
+    color: #666;
 }
 
-.service-info { padding: 25px; }
-
-.service-info h3 {
-  color: var(--gold);
-  font-size: 20px;
-  margin-bottom: 10px;
+.service-number {
+    color: var(--gold);
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
-.service-info p {
-  color: #ccc;
-  font-size: 14px;
+.projects {
+    background: white;
 }
 
-/* ABOUT */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-  align-items: center;
+.projects p {
+    color: #555;
+    max-width: 750px;
 }
 
-.about-image img {
-  width: 100%;
-  height: 430px;
-  object-fit: cover;
+.contact {
+    background: var(--black);
+    color: white;
 }
 
-.about-text h2 {
-  font-size: 36px;
-  line-height: 1.2;
-  margin-bottom: 20px;
+.contact .section-title {
+    color: white;
 }
 
-.about-text h2 span { color: var(--gold); }
-
-.about-text p {
-  color: #c5c5c5;
-  margin-bottom: 17px;
+.contact-info {
+    margin: 25px 0;
 }
 
-/* COMMITMENT */
-
-.commitment {
-  text-align: center;
-  background:
-    linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.88)),
-    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=85")
-    center/cover;
+.contact-info p {
+    margin: 12px 0;
 }
 
-.commitment h2 {
-  font-size: 36px;
-  margin-bottom: 15px;
+.contact-info a {
+    color: var(--gold);
+    text-decoration: none;
 }
-
-.commitment h2 span { color: var(--gold); }
-
-.commitment p {
-  max-width: 750px;
-  margin: auto;
-  color: #ddd;
-}
-
-/* GALLERY */
-
-.gallery { background: #171717; }
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 18px;
-}
-
-.gallery-item {
-  height: 270px;
-  overflow: hidden;
-  border: 1px solid #383838;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.gallery-item:hover img { transform: scale(1.08); }
-
-.gallery-note {
-  text-align: center;
-  color: #aaa;
-  font-size: 13px;
-  margin-top: 20px;
-}
-
-/* CONTACT */
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.contact-card {
-  padding: 30px 20px;
-  text-align: center;
-  background: #202020;
-  border-bottom: 3px solid var(--gold);
-}
-
-.contact-card .icon {
-  font-size: 30px;
-  margin-bottom: 12px;
-}
-
-.contact-card h3 {
-  color: var(--gold);
-  margin-bottom: 10px;
-}
-
-.contact-card p,
-.contact-card a {
-  color: #ddd;
-  overflow-wrap: anywhere;
-}
-
-.contact-action {
-  text-align: center;
-  margin-top: 40px;
-}
-
-/* FOOTER */
 
 footer {
-  background: #080808;
-  padding: 40px 8%;
-  text-align: center;
-  color: #aaa;
-  font-size: 13px;
-  border-top: 1px solid #42371d;
+    background: #080808;
+    color: #bbbbbb;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+    border-top: 2px solid var(--gold);
 }
-
-footer strong {
-  color: var(--gold);
-  font-size: 19px;
-}
-
-footer p { margin: 5px; }
 
 .whatsapp-float {
-  position: fixed;
-  bottom: 22px;
-  right: 20px;
-  background: #25d366;
-  color: white;
-  padding: 13px 19px;
-  border-radius: 40px;
-  font-weight: bold;
-  z-index: 200;
-  box-shadow: 0 4px 15px #0008;
+    position: fixed;
+    bottom: 20px;
+    right: 18px;
+    background: #25d366;
+    color: white;
+    padding: 13px 17px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    z-index: 100;
 }
 
-@media(max-width:750px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
 
-  nav {
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
 
-  nav a { font-size: 11px; }
+    .hero {
+        min-height: 440px;
+        padding: 65px 7%;
+    }
 
-  .hero {
-    min-height: 560px;
-    padding: 80px 7%;
-    background-position: center;
-  }
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
 
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-image img { height: 300px; }
-
-  section { padding: 65px 7%; }
-
-  .whatsapp-float {
-    right: 12px;
-    bottom: 12px;
-  }
+    section {
+        padding: 55px 7%;
+    }
 }
 </style>
 </head>
@@ -384,252 +264,199 @@ footer p { margin: 5px; }
 <body>
 
 <header>
-  <div class="logo">INTOKOZO BUSINESS PROJECT</div>
+    <div class="logo">
+        INTOKOZO BUSINESS PROJECT
+    </div>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
 <main>
 
-<!-- HERO -->
-
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">Construction • Renovations • Maintenance</div>
+
+    <small>CONSTRUCTION • QUALITY • COMMITMENT</small>
 
     <h1>
-      Building Your Vision.
-      <span>Creating Excellence.</span>
+        Building Your Vision.
+        Creating Your Future.
     </h1>
 
     <p>
-      Professional construction, renovation, painting
-      and plumbing services in Orange Farm, Gauteng.
-      Let's turn your vision into reality.
+        Welcome to INTOKOZO BUSINESS PROJECT.
+        We provide building construction, renovation,
+        painting and plumbing services in Orange Farm
+        and surrounding areas.
     </p>
 
-    <a href="#services" class="btn">Explore Our Services</a>
+    <a class="button"
+       href="https://wa.me/27817412032">
+       REQUEST A QUOTE
+    </a>
 
-    <a href="https://wa.me/27817412032"
-       class="btn btn-outline">Get A Quotation</a>
-  </div>
 </section>
 
-<!-- SERVICES -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About Our Business</h2>
+    <div class="gold-line"></div>
+
+    <p>
+        INTOKOZO BUSINESS PROJECT is a construction
+        services business based in Orange Farm,
+        Gauteng, South Africa.
+
+        We offer building construction, renovations,
+        painting and plumbing services to meet
+        different property improvement needs.
+
+        Our aim is to provide quality workmanship,
+        dependable service and professional
+        customer care.
+
+        We believe every project deserves attention,
+        commitment and a focus on quality.
+    </p>
+
+</section>
 
 <section class="services" id="services">
 
-  <div class="section-title">
-    <h2>Our <span>Services</span></h2>
+    <h2 class="section-title">Our Services</h2>
     <div class="gold-line"></div>
-    <p>Professional solutions for your property and building needs.</p>
-  </div>
 
-  <div class="service-grid">
+    <p class="services-intro">
+        We offer a range of construction and
+        property improvement services.
+    </p>
 
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&w=800&q=80"
-           alt="Building construction">
-      <div class="service-info">
-        <h3>Building Construction</h3>
-        <p>Construction services for new building projects and property development.</p>
-      </div>
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="service-number">01</div>
+            <h3>Building Construction</h3>
+            <p>
+                Building construction services
+                for residential and other
+                property projects.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-number">02</div>
+            <h3>Renovations</h3>
+            <p>
+                Property renovation and improvement
+                services to help transform spaces.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-number">03</div>
+            <h3>Painting</h3>
+            <p>
+                Painting services to refresh,
+                maintain and improve properties.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-number">04</div>
+            <h3>Plumbing</h3>
+            <p>
+                Plumbing services for residential
+                property needs and improvements.
+            </p>
+        </div>
+
     </div>
 
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
-           alt="Modern renovated home">
-      <div class="service-info">
-        <h3>Renovations</h3>
-        <p>Transform and improve your property with renovation and improvement services.</p>
-      </div>
-    </div>
-
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80"
-           alt="Painting work">
-      <div class="service-info">
-        <h3>Painting</h3>
-        <p>Interior and exterior painting to refresh and enhance your spaces.</p>
-      </div>
-    </div>
-
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=800&q=80"
-           alt="Plumbing installation">
-      <div class="service-info">
-        <h3>Plumbing</h3>
-        <p>Plumbing installations, repairs and maintenance for your property.</p>
-      </div>
-    </div>
-
-  </div>
 </section>
 
-<!-- ABOUT -->
+<section class="projects" id="projects">
 
-<section id="about">
-  <div class="about-grid">
-
-    <div class="about-image">
-      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85"
-           alt="Construction architecture">
-    </div>
-
-    <div class="about-text">
-      <div class="eyebrow">Who We Are</div>
-
-      <h2>Building With <span>Purpose.</span></h2>
-
-      <p>
-        INTOKOZO BUSINESS PROJECT is a construction
-        and property improvement business based in
-        Orange Farm, Gauteng, South Africa.
-      </p>
-
-      <p>
-        We offer building construction, renovations,
-        painting and plumbing services for residential
-        and commercial clients.
-      </p>
-
-      <p>
-        Our goal is to provide quality workmanship,
-        reliable service and customer satisfaction.
-      </p>
-
-      <a href="#contact" class="btn">Work With Us</a>
-    </div>
-
-  </div>
-</section>
-
-<!-- COMMITMENT -->
-
-<section class="commitment">
-  <div class="eyebrow">Our Commitment</div>
-
-  <h2>Let's Build Something <span>Great.</span></h2>
-
-  <p>
-    Every project matters. We aim to deliver dependable
-    service and quality results that help our clients
-    improve their properties.
-    Contact us to discuss your next project.
-  </p>
-
-  <br>
-
-  <a href="https://wa.me/27817412032" class="btn">
-    Request A Quotation
-  </a>
-</section>
-
-<!-- GALLERY -->
-
-<section class="gallery" id="gallery">
-
-  <div class="section-title">
-    <h2>Our <span>Gallery</span></h2>
+    <h2 class="section-title">Our Projects</h2>
     <div class="gold-line"></div>
-    <p>A glimpse of construction, architecture and property improvement.</p>
-  </div>
 
-  <div class="gallery-grid">
+    <p>
+        Every project represents an opportunity
+        to create something meaningful.
 
-    <div class="gallery-item">
-      <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85"
-           alt="Modern architectural building">
-    </div>
-
-    <div class="gallery-item">
-      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
-           alt="Construction site">
-    </div>
-
-    <div class="gallery-item">
-      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85"
-           alt="Interior design">
-    </div>
-
-  </div>
-
-  <p class="gallery-note">
-    Illustrative photographs. Replace these with actual
-    INTOKOZO BUSINESS PROJECT work when available.
-  </p>
+        Contact us to discuss your next
+        construction or property improvement project.
+    </p>
 
 </section>
 
-<!-- CONTACT -->
+<section class="contact" id="contact">
 
-<section id="contact">
-
-  <div class="section-title">
-    <h2>Get In <span>Touch</span></h2>
+    <h2 class="section-title">Get In Touch</h2>
     <div class="gold-line"></div>
-    <p>Let's discuss your next construction project.</p>
-  </div>
 
-  <div class="contact-grid">
+    <p>
+        Have a construction project in mind?
+        Contact INTOKOZO BUSINESS PROJECT
+        for enquiries and quotations.
+    </p>
 
-    <div class="contact-card">
-      <div class="icon">📞</div>
-      <h3>Phone</h3>
-      <a href="tel:0817412022">081 741 2022</a>
+    <div class="contact-info">
+
+        <p>
+            <strong>Business:</strong>
+            INTOKOZO BUSINESS PROJECT
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            <a href="tel:0817412032">
+                081 741 2032
+            </a>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:noluthandosikwatsha@gmail.com">
+                noluthandosikwatsha@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Location:</strong>
+            Orange Farm, Gauteng, South Africa
+        </p>
+
     </div>
 
-    <div class="contact-card">
-      <div class="icon">✉️</div>
-      <h3>Email</h3>
-      <a href="mailto:noluthandosikwatsha@gmail.com">
-        noluthandosikwatsha@gmail.com
-      </a>
-    </div>
-
-    <div class="contact-card">
-      <div class="icon">📍</div>
-      <h3>Location</h3>
-      <p>Orange Farm, Gauteng, South Africa</p>
-    </div>
-
-  </div>
-
-  <div class="contact-action">
-    <a class="btn"
-       href="https://wa.me/27817412032?text=Hello%20INTOKOZO%20BUSINESS%20PROJECT.%20I%20would%20like%20to%20request%20a%20quotation.">
-      Chat With Us on WhatsApp
+    <a class="button"
+       href="https://wa.me/27817412032">
+       CONTACT US ON WHATSAPP
     </a>
-  </div>
 
 </section>
 
 </main>
 
-<footer>
-  <p><strong>INTOKOZO BUSINESS PROJECT</strong></p>
-  <p>Building Construction | Renovations | Painting | Plumbing</p>
-  <p>Orange Farm, Gauteng, South Africa</p>
-  <br>
-  <p>© <span id="year"></span> INTOKOZO BUSINESS PROJECT. All Rights Reserved.</p>
-</footer>
-
 <a class="whatsapp-float"
-   href="https://wa.me/27817412022"
-   aria-label="Contact us on WhatsApp">
-   WhatsApp
+   href="https://wa.me/27817412032">
+   WhatsApp Us
 </a>
 
-<script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
+<footer>
+    <p>
+        © 2026 INTOKOZO BUSINESS PROJECT.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Building with Purpose. Serving with Commitment.
+    </p>
+</footer>
 
 </body>
 </html>
