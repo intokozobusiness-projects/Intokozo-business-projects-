@@ -1,0 +1,880 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>INTOKOZO BUSINESS PROJECTS | Building Excellence</title>
+
+<meta name="description" content="INTOKOZO BUSINESS PROJECTS (PTY) LTD. Building construction, renovations, painting and plumbing in Orange Farm, Gauteng. 100% Black-owned.">
+
+<meta name="theme-color" content="#111111">
+
+<style>
+:root {
+  --black: #111111;
+  --gold: #c5a044;
+  --lightgold: #e5cd85;
+  --burgundy: #762b45;
+  --white: #ffffff;
+  --grey: #bdbdbd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: #0b0b0b;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-area img {
+  width: 75px;
+  height: 70px;
+  object-fit: contain;
+  background: white;
+  border-radius: 5px;
+}
+
+.logo-text {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo-text strong {
+  display: block;
+  color: var(--gold);
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: var(--gold);
+  font-size: 28px;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  background: var(--gold);
+  color: #111;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: .3s;
+  border: 1px solid var(--gold);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--lightgold);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 1px solid var(--gold);
+  color: white;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: #111;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg,
+      rgba(0,0,0,.94),
+      rgba(0,0,0,.68)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 750px;
+  padding: 90px 0;
+}
+
+.tagline {
+  color: var(--lightgold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 75px);
+  line-height: 1.08;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ddd;
+  max-width: 650px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.ownership {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 10px 16px;
+  border-left: 4px solid var(--gold);
+  background: rgba(255,255,255,.08);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 85px 0;
+}
+
+.section-label {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.section-title {
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 12px 0 20px;
+  line-height: 1.2;
+}
+
+.section-description {
+  color: var(--grey);
+  max-width: 750px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.company-card {
+  padding: 30px;
+  border: 1px solid var(--gold);
+  background: #1a1a1a;
+}
+
+.company-card h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+/* SERVICES */
+
+.services {
+  background: #191919;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: #222;
+  padding: 28px 20px;
+  border-bottom: 3px solid var(--gold);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  background: #292929;
+}
+
+.service-number {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.service-card h3 {
+  margin: 15px 0 10px;
+}
+
+.service-card p {
+  color: var(--grey);
+  font-size: 14px;
+}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.why-card {
+  border-top: 2px solid var(--gold);
+  padding-top: 20px;
+}
+
+.why-card h3 {
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  color: var(--grey);
+}
+
+/* PROJECTS */
+
+.projects {
+  background: #191919;
+}
+
+.project-box {
+  margin-top: 30px;
+  border: 1px dashed var(--gold);
+  padding: 35px;
+  text-align: center;
+  color: var(--grey);
+}
+
+.project-box strong {
+  display: block;
+  color: var(--lightgold);
+  font-size: 21px;
+}
+
+/* CUSTOMER SERVICE */
+
+.customer-service {
+  background: linear-gradient(120deg, #762b45, #381624);
+  text-align: center;
+}
+
+.customer-service p {
+  max-width: 700px;
+  margin: 15px auto 25px;
+  color: #eee;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+}
+
+.contact-details {
+  margin-top: 25px;
+}
+
+.contact-item {
+  background: #202020;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-left: 3px solid var(--gold);
+}
+
+.contact-item small {
+  display: block;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-item a {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+form {
+  background: #1d1d1d;
+  padding: 28px;
+  border: 1px solid #4c4027;
+}
+
+form h3 {
+  margin-bottom: 20px;
+  color: var(--gold);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  background: #101010;
+  border: 1px solid #555;
+  color: white;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+form button {
+  width: 100%;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 0;
+  background: #080808;
+  border-top: 2px solid var(--gold);
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+footer p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+/* WHATSAPP FLOAT */
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 100;
+  background: #25d366;
+  color: #fff;
+  padding: 14px 19px;
+  border-radius: 35px;
+  font-weight: bold;
+  box-shadow: 0 3px 15px #0008;
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #111;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:480px) {
+  .logo-area img {
+    width: 58px;
+    height: 55px;
+  }
+
+  .logo-text {
+    font-size: 10px;
+  }
+
+  .logo-text strong {
+    font-size: 16px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .hero {
+    min-height: 560px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+<a href="#home" class="logo-area">
+<img src="./logo.jpg" alt="INTOKOZO original logo">
+<div class="logo-text">
+<strong>INTOKOZO</strong>
+BUSINESS PROJECTS (PTY) LTD
+</div>
+</a>
+
+<button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+
+<nav class="nav-links" id="navLinks">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT US</a>
+<a href="#services">SERVICES</a>
+<a href="#projects">PROJECTS</a>
+<a href="#contact">CONTACT</a>
+<a class="btn" href="https://wa.me/27817412022">GET A QUOTE</a>
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="tagline">
+Construction • Renovations • Maintenance
+</div>
+
+<h1>
+BUILDING WITH <span>PURPOSE.</span><br>
+DELIVERING WITH PRIDE.
+</h1>
+
+<p>
+Welcome to INTOKOZO BUSINESS PROJECTS (PTY) LTD.
+We provide construction and property improvement services
+with a commitment to professional customer service.
+</p>
+
+<div class="hero-buttons">
+<a class="btn" href="#contact">REQUEST A QUOTATION</a>
+<a class="btn-outline" href="#services">OUR SERVICES</a>
+</div>
+
+<div class="ownership">
+100% BLACK-OWNED BUSINESS
+</div>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid">
+
+<div>
+<div class="section-label">WHO WE ARE</div>
+
+<h2 class="section-title">
+Building relationships through quality service.
+</h2>
+
+<p class="section-description">
+INTOKOZO BUSINESS PROJECTS (PTY) LTD is a
+construction services business based in Orange Farm,
+Gauteng, South Africa.
+
+Our services include building construction,
+renovations, painting and plumbing.
+
+We believe in professional communication,
+understanding our clients' requirements and
+providing practical construction solutions.
+</p>
+
+</div>
+
+<div class="company-card">
+<h3>COMPANY PROFILE</h3>
+
+<p><strong>Registered Name:</strong><br>
+INTOKOZO BUSINESS PROJECTS (PTY) LTD</p>
+
+<p><strong>Registration Number:</strong><br>
+2024/648382/07</p>
+
+<p><strong>Ownership:</strong><br>
+100% Black-owned</p>
+
+<p><strong>Location:</strong><br>
+Orange Farm, Gauteng, South Africa</p>
+</div>
+
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="container">
+
+<div class="section-label">WHAT WE DO</div>
+<h2 class="section-title">Our Services</h2>
+
+<p class="section-description">
+We offer construction and property improvement
+services. Contact us to discuss your requirements
+and request a quotation.
+</p>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-number">01</div>
+<h3>Building Construction</h3>
+<p>Construction services for residential and other building requirements.</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">02</div>
+<h3>Renovations</h3>
+<p>Improving, upgrading and transforming existing spaces.</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">03</div>
+<h3>Painting</h3>
+<p>Interior and exterior painting services for property improvement.</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">04</div>
+<h3>Plumbing</h3>
+<p>Plumbing installation, repair and maintenance enquiries.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<div class="section-label">OUR COMMITMENT</div>
+<h2 class="section-title">Why Engage INTOKOZO?</h2>
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>Customer Focus</h3>
+<p>We prioritise understanding our clients' needs and maintaining clear communication.</p>
+</div>
+
+<div class="why-card">
+<h3>Professional Approach</h3>
+<p>We aim to provide clear project discussions and quotation processes.</p>
+</div>
+
+<div class="why-card">
+<h3>Community Identity</h3>
+<p>A proudly Black-owned business based in Orange Farm, Gauteng.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="projects" id="projects">
+<div class="container">
+
+<div class="section-label">OUR PORTFOLIO</div>
+<h2 class="section-title">Our Projects</h2>
+
+<p class="section-description">
+Our project portfolio will showcase verified
+construction and renovation work undertaken by
+INTOKOZO BUSINESS PROJECTS.
+</p>
+
+<div class="project-box">
+<strong>PROJECT GALLERY COMING SOON</strong>
+Genuine company project photographs and descriptions
+will be added here.
+</div>
+
+</div>
+</section>
+
+<section class="customer-service">
+<div class="container">
+
+<div class="section-label">WE ARE READY TO ASSIST</div>
+
+<h2 class="section-title">
+Your Project. Our Commitment.
+</h2>
+
+<p>
+Planning a new building, renovation, painting or
+plumbing project? Get in touch with our team.
+We welcome enquiries and quotation requests.
+</p>
+
+<a class="btn" href="https://wa.me/27817412022">
+CHAT WITH US ON WHATSAPP
+</a>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container contact-grid">
+
+<div>
+
+<div class="section-label">GET IN TOUCH</div>
+
+<h2 class="section-title">
+Let's discuss your next project.
+</h2>
+
+<p class="section-description">
+Contact INTOKOZO BUSINESS PROJECTS for
+construction enquiries and quotation requests.
+</p>
+
+<div class="contact-details">
+
+<div class="contact-item">
+<small>Telephone / WhatsApp</small>
+<a href="tel:+27817412022">081 741 2022</a>
+</div>
+
+<div class="contact-item">
+<small>Email Address</small>
+<a href="mailto:noluthandosikwatsha@gmail.com">
+noluthandosikwatsha@gmail.com
+</a>
+</div>
+
+<div class="contact-item">
+<small>Business Location</small>
+Orange Farm, Gauteng, South Africa
+</div>
+
+</div>
+</div>
+
+<form onsubmit="sendEnquiry(event)">
+
+<h3>REQUEST A QUOTATION</h3>
+
+<input id="customerName" type="text"
+placeholder="Your full name" required>
+
+<input id="customerPhone" type="tel"
+placeholder="Your contact number" required>
+
+<select id="service" required>
+<option value="">Select a service</option>
+<option>Building Construction</option>
+<option>Renovations</option>
+<option>Painting</option>
+<option>Plumbing</option>
+<option>Other Enquiry</option>
+</select>
+
+<input id="projectLocation" type="text"
+placeholder="Project location">
+
+<textarea id="projectDetails"
+placeholder="Describe your project requirements..."
+required></textarea>
+
+<button class="btn" type="submit">
+SEND QUOTATION REQUEST
+</button>
+
+</form>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer-grid">
+
+<div>
+<h3 style="color:#c5a044">INTOKOZO BUSINESS PROJECTS</h3>
+<p>100% Black-owned business.</p>
+</div>
+
+<div>
+<p>Orange Farm, Gauteng, South Africa</p>
+<p>© <span id="year"></span> INTOKOZO BUSINESS PROJECTS (PTY) LTD.</p>
+</div>
+
+</div>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/27817412022"
+target="_blank" rel="noopener">
+WhatsApp Us
+</a>
+
+<script>
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("active");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+function sendEnquiry(event) {
+
+  event.preventDefault();
+
+  const name =
+    document.getElementById("customerName").value.trim();
+
+  const phone =
+    document.getElementById("customerPhone").value.trim();
+
+  const service =
+    document.getElementById("service").value;
+
+  const location =
+    document.getElementById("projectLocation").value.trim();
+
+  const details =
+    document.getElementById("projectDetails").value.trim();
+
+  const message =
+    "Hello INTOKOZO BUSINESS PROJECTS." +
+    "\nName: " + name +
+    "\nContact: " + phone +
+    "\nService: " + service +
+    "\nProject Location: " + location +
+    "\nProject Details: " + details;
+
+  const whatsappURL =
+    "https://wa.me/27817412022?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+
+}
+
+</script>
+
+</body>
+</html>
